@@ -1,5 +1,3 @@
-# Payit System Research
-
 ### conceptual processes:
 
 1. **Understanding the problem**
