@@ -25,6 +25,8 @@
 - consistency
 - payment security
 
+4. **wrap up**
+
 
 
 
